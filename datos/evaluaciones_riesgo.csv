@@ -1,0 +1,11 @@
+evaluacion_id,asegurado_id,fecha_evaluacion,puntaje_riesgo,nivel_riesgo,probabilidad_siniestro_anual,factores_riesgo
+1,1,2024-01-10,62.50,MEDIO,0.1850,Dos siniestros de auto en un año
+2,2,2024-03-10,38.00,BAJO,0.0920,Sin antecedentes relevantes
+3,3,2023-07-05,71.25,ALTO,0.2410,Vivienda en zona con historial de incendios
+4,4,2024-02-12,44.75,MEDIO,0.1180,Primer año como asegurada
+5,5,2023-10-05,84.50,MUY_ALTO,0.3275,"Transportista, alta exposición en carretera"
+6,6,2024-01-15,55.00,MEDIO,0.1540,Edad mayor de 55 años
+7,7,2023-08-20,29.50,BAJO,0.0710,"Joven, sin siniestros previos"
+8,8,2024-06-05,41.00,BAJO,0.1050,Vivienda con alarma y protecciones
+9,9,2024-05-08,66.80,ALTO,0.2130,"Uso agrícola del vehículo, caminos rurales"
+10,10,2024-02-05,22.35,BAJO,0.0580,"Estudiante, bajo uso del seguro"

@@ -1,0 +1,11 @@
+asegurado_id,nombre,apellido_paterno,apellido_materno,fecha_nacimiento,sexo,estado_civil,ocupacion,ciudad,estado,correo,telefono,fecha_registro
+1,Juan Carlos,Hernández,Ruiz,1985-03-14,M,CASADO,Ingeniero,Morelia,Michoacán,jchernandez@mail.com,4431112233,2022-01-15
+2,María Fernanda,López,García,1990-07-22,F,SOLTERO,Médica,Morelia,Michoacán,mflopez@mail.com,4432223344,2022-02-10
+3,Roberto,Martínez,Sosa,1978-11-05,M,CASADO,Comerciante,Uruapan,Michoacán,rmartinez@mail.com,4523334455,2021-06-20
+4,Ana Paula,González,Mendoza,1995-01-30,F,SOLTERO,Diseñadora,Zamora,Michoacán,apgonzalez@mail.com,3514445566,2023-03-05
+5,Luis Miguel,Torres,Vargas,1982-09-18,M,DIVORCIADO,Transportista,Uruapan,Michoacán,lmtorres@mail.com,4525556677,2021-09-12
+6,Carmen,Ramírez,Ortiz,1969-05-27,F,VIUDO,Jubilada,Pátzcuaro,Michoacán,cramirez@mail.com,4346667788,2020-11-08
+7,Diego,Fernández,Luna,1998-12-02,M,SOLTERO,Programador,Morelia,Michoacán,dfernandez@mail.com,4437778899,2023-07-19
+8,Valeria,Castillo,Ríos,1988-04-11,F,CASADO,Arquitecta,Morelia,Michoacán,vcastillo@mail.com,4438889900,2022-05-25
+9,Jorge Alberto,Morales,Peña,1975-08-23,M,CASADO,Agricultor,Uruapan,Michoacán,jamorales@mail.com,4529990011,2021-04-17
+10,Sofía,Navarro,Campos,2000-02-14,F,SOLTERO,Estudiante,Zamora,Michoacán,snavarro@mail.com,3510001122,2024-01-09

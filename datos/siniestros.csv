@@ -1,0 +1,17 @@
+siniestro_id,numero_siniestro,poliza_id,fecha_siniestro,fecha_reporte,causa,descripcion,monto_reclamado,monto_aprobado,estado
+1,SIN-2023-001,1,2023-05-11,2023-05-12,ACCIDENTE,Choque por alcance en avenida principal,45000.00,41000.00,PAGADO
+2,SIN-2023-002,1,2023-09-28,2023-09-30,ROBO,Robo de autopartes (espejos y rines),18000.00,15000.00,PAGADO
+3,SIN-2024-003,2,2024-06-15,2024-06-16,ACCIDENTE,Colisión múltiple en carretera,120000.00,108000.00,PAGADO
+4,SIN-2023-004,3,2023-08-20,2023-08-25,ENFERMEDAD,Hospitalización por apendicitis,68000.00,62000.00,PAGADO
+5,SIN-2024-005,4,2024-07-09,2024-07-10,ENFERMEDAD,Cirugía de rodilla programada,95000.00,87000.00,PAGADO
+6,SIN-2024-006,4,2024-10-02,2024-10-05,ACCIDENTE,Fractura de muñeca por caída,32000.00,29500.00,APROBADO
+7,SIN-2023-007,6,2023-11-14,2023-11-15,INCENDIO,Incendio en cocina por corto circuito,210000.00,196000.00,PAGADO
+8,SIN-2024-008,7,2024-08-21,2024-08-21,ROBO,Robo total del vehículo,290000.00,275000.00,PAGADO
+9,SIN-2023-009,8,2023-03-17,2023-03-19,ACCIDENTE,Choque contra objeto fijo,56000.00,,RECHAZADO
+10,SIN-2023-010,9,2023-12-24,2023-12-26,ACCIDENTE,Accidente en carretera por lluvia,78000.00,71500.00,PAGADO
+11,SIN-2024-011,9,2024-05-30,2024-06-01,OTRO,Daños a terceros por maniobra,24000.00,21000.00,PAGADO
+12,SIN-2024-012,12,2024-09-12,2024-09-13,DESASTRE_NATURAL,Inundación por lluvias intensas,135000.00,121000.00,PAGADO
+13,SIN-2024-013,13,2024-08-05,2024-08-07,ACCIDENTE,Choque en crucero con semáforo,64000.00,58000.00,APROBADO
+14,SIN-2024-014,14,2024-06-18,2024-06-20,ENFERMEDAD,"Tratamiento de neumonía, hospitalización",54000.00,49800.00,PAGADO
+15,SIN-2024-015,11,2024-04-11,2024-04-15,ENFERMEDAD,Estudios y tratamiento ambulatorio,21000.00,,EN_EVALUACION
+16,SIN-2024-016,2,2024-11-19,2024-11-20,OTRO,"Cristalazo, rotura de parabrisas",6500.00,,REPORTADO
